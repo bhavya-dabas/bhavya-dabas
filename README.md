@@ -8,7 +8,7 @@ Cloud DevOps Engineer · SRE · Infrastructure Automation
 
 I build reliable, automated infrastructure — pipelines that deploy
 cleanly, systems that surface problems before users do, and platforms
-that makes engineers faster.
+that make engineers faster.
 
 Currently working on multi-tenant cloud infrastructure and SRE
 practices involving IaC automation, observability, and incident
@@ -42,27 +42,25 @@ Kubernetes · Prometheus · Grafana · ArgoCD · Ansible
 ## Projects
 
 **[microservices-cicd-stack](https://github.com/bhavya-dabas/microservices-cicd-stack)**
-Production-grade microservices architecture with Docker multi-stage
-builds, GitHub Actions CI/CD pipeline with automated rollback, and
-NGINX TLS reverse proxy. Reduced image size by 40%.
-
-**[pdf-outline-extractor](https://github.com/bhavya-dabas/pdf-outline-extractor)**
-ML-based document structure extractor with OCR fallback, identifying
-headings and hierarchy from unstructured PDFs. Built with Python,
-scikit-learn, and Docker.
-
-**[persona-document-analyst](https://github.com/bhavya-dabas/persona-document-analyst)**
-Persona-aware PDF section ranker using a 6-dimensional relevance
-scoring model. Ranks document sections by relevance to a defined
-user persona using TF-IDF and NLP techniques.
+A React, Express and MongoDB app that builds, tests and deploys itself
+with GitHub Actions. NGINX handles HTTPS, and a failed health check rolls
+the release back. Started as a hackathon project on AWS.
 
 **[rpa-analytics-dashboard](https://github.com/bhavya-dabas/rpa-analytics-dashboard)**
-Automated ticket escalation engine with a real-time NOC analytics
-dashboard. Built with Python, Flask, and SQL.
+Finds overdue support tickets, escalates them, retries failures and shows
+the results on a Flask dashboard. The ticketing system is simulated.
 
-**[mern-docker-deployment](https://github.com/bhavya-dabas/mern-docker-deployment)**
-MERN stack containerised with Docker Compose, NGINX TLS termination,
-and a zero-downtime CI/CD pipeline on a cloud VM.
+**[pdf-outline-extractor](https://github.com/bhavya-dabas/pdf-outline-extractor)**
+Finds the title and headings of a PDF from its layout, with OCR for
+scanned pages. Accuracy is measured on hand-labelled documents.
+
+**[persona-document-analyst](https://github.com/bhavya-dabas/persona-document-analyst)**
+Ranks the sections of several PDFs for a reader and the job they must do,
+using TF-IDF. Runs offline.
+
+**[wildfire-detection-cnn](https://github.com/bhavya-dabas/AICTE-Internship)**
+A TensorFlow image classifier that tells wildfire photos from other forest
+photos, with 76.6% test accuracy. Built during my AICTE internship.
 
 ---
 
